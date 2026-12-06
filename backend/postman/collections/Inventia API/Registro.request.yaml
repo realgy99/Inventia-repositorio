@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/api/auth/register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"nombre\": \"Carlos Pérez\",\r
+
+    \  \"nombreNegocio\": \"Tienda El Barrio\",\r
+
+    \  \"email\": \"carlos@inventia.com\",\r
+
+    \  \"password\": \"mipassword123\"\r
+
+    }"
+order: 2000

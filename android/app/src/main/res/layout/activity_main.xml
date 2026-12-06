@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_height="match_parent">
+<LinearLayout android:id="@+id/main"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <RelativeLayout
+        android:id="@+id/login_cabecera"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:orientation="vertical"
+        android:background="@drawable/cabecera_verde">
+
+        <ImageView
+            android:id="@+id/login_logo"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/logo"
+            android:layout_marginLeft="10sp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Inventia"
+            android:textSize="30sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:fontFamily="@font/manrope_bold"
+            android:layout_toRightOf="@id/login_logo"
+            android:layout_marginLeft="10sp"/>
+
+        <TextView
+            android:id="@+id/texto_negocio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TU NEGOCIO, SIEMPRE BAJO CONTROL"
+            android:textSize="13sp"
+            android:textColor="#CCDF5A"
+            android:fontFamily="@font/manrope_bold"
+            android:layout_below="@id/login_logo"
+            android:layout_marginLeft="15sp"
+            android:layout_marginTop="15sp"/>
+        <TextView
+            android:id="@+id/texto_menos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Menos cuentas."
+            android:textSize="25sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginLeft="15sp"
+            android:layout_below="@id/texto_negocio"
+            android:fontFamily="@font/manrope_regular"
+            android:textFontWeight="700"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Más crecimiento."
+            android:textSize="25sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginLeft="15sp"
+            android:layout_below="@id/texto_menos"
+            android:fontFamily="@font/manrope_regular"
+            android:textFontWeight="700"/>
+        
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@+id/cuerpo_login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginLeft="15sp"
+        android:layout_marginRight="15sp">
+
+
+        <TextView
+            android:id="@+id/cuerpo_bienvenido"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BIENVENIDO DE NUEVO"
+            android:textColor="#165C40"
+            android:fontFamily="@font/dmsans_18pt_regular"
+            android:layout_marginTop="30sp"
+            android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/inicia_sesion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Inicia sesión en Inventia"
+            android:textColor="@color/black"
+            android:textSize="25sp"
+            android:layout_below="@+id/cuerpo_bienvenido"
+            android:fontFamily="@font/dmsans_18pt_bold"/>
+
+        <TextView
+            android:id="@+id/accede"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Accede a tu negocio y continúa donde lo dejaste"
+            android:textColor="#748079"
+            android:textSize="13sp"
+            android:layout_marginTop="10sp"
+            android:layout_below="@+id/inicia_sesion"
+            android:fontFamily="@font/dmsans_18pt_regular"/>
+
+        <LinearLayout
+            android:id="@+id/ln_botones"
+            android:layout_width="370sp"
+            android:layout_height="50sp"
+            android:orientation="horizontal"
+            android:background="@drawable/botones_inicio_sesion"
+            android:layout_marginTop="30sp"
+            android:layout_below="@id/accede">
+
+            <Button
+                android:id="@+id/btn_iniciar_sesion"
+                android:layout_width="170sp"
+                android:layout_height="40sp"
+                android:layout_marginTop="5sp"
+                android:layout_marginHorizontal="5sp"
+                android:text="Iniciar sesión"
+                android:background="@drawable/boton_activado"
+                app:backgroundTint="@null"
+                android:textColor="#165C40"
+                android:textSize="10sp"
+                android:fontFamily="@font/dmsans_18pt_bold">
+            </Button>
+            <Button
+                android:id="@+id/btn_crear_cuenta"
+                android:layout_width="170sp"
+                android:layout_height="40sp"
+                android:layout_marginTop="5sp"
+                android:layout_marginHorizontal="5sp"
+                android:text="Crear cuenta"
+                android:background="@drawable/boton_desactivado"
+                app:backgroundTint="@null"
+                android:textColor="#165C40"
+                android:textSize="10sp"
+                android:fontFamily="@font/dmsans_18pt_bold">
+            </Button>
+        </LinearLayout>
+        <TextView
+            android:id="@+id/tv_correo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Correo electrónico"
+            android:layout_below="@+id/ln_botones"
+            android:layout_marginTop="20sp"
+            android:textSize="10sp"
+            android:fontFamily="@font/dmsans_18pt_bold"/>
+
+        <LinearLayout
+            android:id="@+id/ln_correo"
+            android:layout_width="360sp"
+            android:layout_height="50sp"
+            android:orientation="vertical"
+            android:layout_below="@+id/tv_correo"
+            android:layout_marginTop="10sp"
+            android:background="@drawable/botones_inicio_sesion">
+
+            <EditText
+                android:id="@+id/et_correo"
+                android:layout_width="350sp"
+                android:layout_height="40sp"
+                android:hint="tu@negocio.com"
+                android:paddingLeft="10sp"
+                android:textSize="12sp"
+                android:fontFamily="@font/dmsans_18pt_bold"
+                android:layout_marginTop="5sp"
+                android:layout_marginHorizontal="5sp"
+                android:background="@drawable/boton_activado"
+                android:inputType="textEmailAddress"/>
+        </LinearLayout>
+        <TextView
+            android:id="@+id/tv_contraseña"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contraseña"
+            android:layout_below="@+id/ln_correo"
+            android:layout_marginTop="15sp"
+            android:textSize="10sp"
+            android:fontFamily="@font/dmsans_18pt_bold"/>
+
+        <LinearLayout
+            android:id="@+id/ln_contraseña"
+            android:layout_width="360sp"
+            android:layout_height="50sp"
+            android:orientation="vertical"
+            android:layout_below="@+id/tv_contraseña"
+            android:layout_marginTop="10sp"
+            android:background="@drawable/botones_inicio_sesion">
+
+            <EditText
+                android:id="@+id/et_contraseña"
+                android:layout_width="350sp"
+                android:layout_height="40sp"
+                android:hint="Tu contraseña"
+                android:paddingLeft="10sp"
+                android:textSize="12sp"
+                android:fontFamily="@font/dmsans_18pt_bold"
+                android:layout_marginTop="5sp"
+                android:layout_marginHorizontal="5sp"
+                android:background="@drawable/boton_activado"
+                android:inputType="textPassword"/>
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/cb_mantener_sesion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/ln_contraseña"
+            android:text="Mantener mi sesión iniciada"
+            android:fontFamily="@font/dmsans_18pt_bold"
+            android:textColor="#748079"
+            android:textSize="10sp"
+            android:button="@drawable/checkbox_verde"
+
+            app:buttonTint="@null"/>
+
+        <Button
+            android:id="@+id/btn_entrar_inventia"
+            android:layout_width="370sp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/cb_mantener_sesion"
+            android:text="Entrar a Inventia"
+            android:fontFamily="@font/dmsans_18pt_bold"
+            android:textSize="13sp"
+            android:background="@drawable/boton_entrar_inventia"
+            app:backgroundTint="@null"/>
+
+        <LinearLayout
+            android:id="@+id/ln_continua_con"
+            android:layout_width="wrap_content"
+            android:layout_height="20sp"
+            android:orientation="horizontal"
+            android:layout_below="@+id/btn_entrar_inventia"
+            android:layout_marginTop="20sp">
+            
+            <TextView
+                android:layout_width="150sp"
+                android:layout_height="1sp"
+                android:background="#748079"
+                android:layout_marginTop="12sp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="o continúa con"
+                android:textSize="8sp"
+                android:textColor="#748079"
+                android:layout_marginHorizontal="10sp"/>
+            <TextView
+                android:layout_width="150sp"
+                android:layout_height="1sp"
+                android:background="#748079"
+                android:layout_marginTop="12sp"/>
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/ln_google"
+            android:layout_width="360sp"
+            android:layout_height="50sp"
+            android:orientation="vertical"
+            android:layout_below="@+id/ln_continua_con"
+            android:layout_marginTop="20sp"
+            android:background="@drawable/botones_inicio_sesion">
+
+            <Button
+                android:layout_width="350dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="5dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="5dp"
+                android:text="Google"
+                android:drawableStart="@drawable/google_icon_logo_svgrepo_com"
+                android:drawablePadding="10dp"
+                android:textColor="@color/black"
+                android:background="@drawable/boton_activado"
+                android:textSize="12dp"
+                android:fontFamily="@font/dmsans_18pt_bold"
+                app:backgroundTint="@null" />
+        </LinearLayout>
+
+    </RelativeLayout>
+</LinearLayout>
+</ScrollView>

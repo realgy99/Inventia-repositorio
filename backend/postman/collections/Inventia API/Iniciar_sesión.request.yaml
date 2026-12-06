@@ -1,0 +1,14 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/api/auth/login
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"email\": \"carlos@inventia.com\",\r
+
+    \  \"password\": \"mipassword123\"\r
+
+    }"
+order: 1000
