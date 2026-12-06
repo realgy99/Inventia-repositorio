@@ -1,1 +1,26 @@
+# Android Studio / Gradle
+android/.gradle/
+android/build/
+android/**/build/
+android/.idea/
+android/local.properties
+android/*.iml
+android/.DS_Store
 
+# Spring Boot / Maven
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/!mvn/wrapper/maven-wrapper.jar
+backend/.idea/
+backend/*.iml
+backend/.DS_Store
+
+# Entorno y secretos
+.env
+*.env
+**/application-local.properties
+**/application-secret.properties
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
