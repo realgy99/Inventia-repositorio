@@ -11,7 +11,7 @@ Para ejecutar el proyecto completo en un entorno local necesitas:
 1. **Java Development Kit (JDK) 21:** Necesario para compilar y ejecutar el backend en Spring Boot (recomendado: Eclipse Temurin / Adoptium o Oracle JDK 21).
 2. **PostgreSQL 18:** Gestor de base de datos relacional, puerto 5434 (incluye **pgAdmin 4** para administrar el esquema).
 3. **Maven 3.9+:** *(Opcional si usas el wrapper `./mvnw` o `./mvnw.cmd` incluido en `backend/`)*.
-4. **Android Studio (Ladybug o superior):** Con el SDK de Android configurado (API 24+ mínimo recomendado) y un emulador o dispositivo físico Android.
+4. **Android Studio (Ladybug o superior):**Version de Android: Android 17.0, API Level 37.2 .Con el SDK de Android configurado (API 24+ mínimo recomendado) y un emulador o dispositivo físico Android.
 5. **Git:** Para clonar y versionar el repositorio.
 
 ---
