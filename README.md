@@ -20,7 +20,7 @@ Para ejecutar el proyecto completo en un entorno local necesitas:
 
 ### 1. Clonar el repositorio
 ```bash
-git clone [https://github.com/realgy99/Inventia-repositorio.git](https://github.com/realgy99/Inventia-repositorio.git)
+git clone https://github.com/realgy99/Inventia-repositorio.git
 cd Inventia-repositorio
 
 ## Configuración clave: contraseña de pgAdmin y móvil por USB
